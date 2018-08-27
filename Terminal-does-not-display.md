@@ -1,0 +1,1 @@
+1. Virus software deletes `winpty` quietly.
